@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Контрольное задание</title>
+
+  <style>
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #0f172a; /* тёмный фон */
+  padding: 40px;
+  color: #e2e8f0;
+}
+
+.card {
+  max-width: 640px;
+  margin: 0 auto;
+  background: #1e293b; /* тёмная карточка */
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  background: #3b82f6;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+.status {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  background: #0f172a; /* нейтральный старт */
+  color: #cbd5e1;
+}
+
+.status--online {
+  background: #052e16;
+  border-color: #14532d;
+  color: #86efac;
+}
+
+.status--offline {
+  background: #3f1d1d;
+  border-color: #7f1d1d;
+  color: #fecaca;
+}
+
+.panel {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #111827;
+  border: 1px solid #334155;
+  color: #cbd5e1;
+}
+
+.hidden {
+  display: none;
+}
+
+  </style>
+</head>
+<body>
+  <div class="card">
+    <button id="logBtn">Войти</button>
+
+    <p id="statusText" class="status">Статус: Гость</p>
+
+    <div id="panel" class="panel hidden">
+      <b>Панель управления</b>
+      <p>Видна только когда пользователь вошёл.</p>
+    </div>
+  </div>
+
+  <script src="./script.js">
+    // ✅ ТУТ ТВОЙ JS
+    // 1) Получи элементы через getElementById
+    // 2) Сделай let isLoggedIn = false
+    // 3) Повесь addEventListener("click", ...)
+    // 4) Внутри if/else сделай всё поведение по условиям выше
+
+  </script>
+</body>
+</html>
+
